@@ -13,15 +13,15 @@
 <meta property="og:site_name" content="A&BS AUTOPROFIS – Kfz-Meisterwerkstatt">
 <meta property="og:title" content="A&BS AUTOPROFIS | Kfz-Meisterwerkstatt Berlin-Mariendorf">
 <meta property="og:description" content="Alle Kfz-Reparaturen, Inspektion, Bremsen, Fahrwerk, Gratis Fehlerspeicher-Check & Ölwechsel-Service am Mariendorfer Damm 49, 12109 Berlin.">
-<meta property="og:image" content="https://www.absprofis.de/logo.png">
-<meta property="og:image:type" content="image/png">
-<meta property="og:image:width" content="512">
-<meta property="og:image:height" content="512">
+<meta property="og:image" content="https://www.absprofis.de/logo-neu.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="1024">
 <meta property="og:locale" content="de_DE">
 
 <!-- Favicon -->
-<link rel="icon" type="image/png" href="https://www.absprofis.de/logo.png">
-<link rel="apple-touch-icon" href="https://www.absprofis.de/logo.png">
+<link rel="icon" type="image/jpeg" href="https://www.absprofis.de/logo-neu.jpg">
+<link rel="apple-touch-icon" href="https://www.absprofis.de/logo-neu.jpg">
 <meta name="theme-color" content="#071a3d">
 
 <script>
@@ -95,10 +95,10 @@
     animation: logoPrecisionEnter 0.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
   }
   .intro-logo-inner {
-    width: 100%; height: 100%; border-radius: 50%; overflow: hidden; background: #000;
+    width: 100%; height: 100%; border-radius: 50%; overflow: hidden; background: #071a3d;
     border: 2px solid #071a3d;
   }
-  .intro-logo-inner img { width: 100%; height: 100%; object-fit: cover; }
+  .intro-logo-inner img { width: 100%; height: 100%; object-fit: cover; transform: scale(1.07); }
   @keyframes logoPrecisionEnter {
     0% { opacity: 0; transform: scale(0.86); }
     100% { opacity: 1; transform: scale(1); }
@@ -177,7 +177,8 @@
   .header-inner { max-width: 1280px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 8px; }
 
   .brand { display: flex; align-items: center; gap: 9px; position: relative; cursor: pointer; flex-shrink: 0; -webkit-tap-highlight-color: transparent; }
-  .brand img { width: 46px; height: 46px; min-width: 46px; object-fit: cover; border-radius: 50%; border: 2px solid var(--gold); box-shadow: 0 0 0 3px rgba(212,175,55,.25); background: #000; transition: transform 0.25s ease; }
+  .brand-logo-wrap { width: 46px; height: 46px; min-width: 46px; border-radius: 50%; overflow: hidden; border: 2px solid var(--gold); box-shadow: 0 0 0 3px rgba(212,175,55,.25); background: #071a3d; flex-shrink: 0; transition: transform 0.25s ease, box-shadow 0.25s ease; }
+  .brand-logo-wrap img { width: 100%; height: 100%; object-fit: cover; transform: scale(1.07); display: block; }
   .brand-text strong { display: block; font-size: 16.5px; line-height: 1.1; white-space: nowrap; letter-spacing: 0.2px; }
   .brand-text span { display: block; font-size: 8.5px; color: var(--gold-light); letter-spacing: 1px; text-transform: uppercase; margin-top: 3px; font-weight: 700; white-space: nowrap; }
 
@@ -317,7 +318,17 @@
   .logo-face-back { opacity: 0; transform: scale(0.92) rotateY(12deg); pointer-events: none; display: flex; flex-direction: column; justify-content: center; text-align: left; }
   .logo-card.switched .logo-face-front { opacity: 0; transform: scale(0.92) rotateY(-12deg); pointer-events: none; }
   .logo-card.switched .logo-face-back { opacity: 1; transform: scale(1) rotateY(0deg); pointer-events: auto; }
-  .logo-face-front img { width: 100%; border-radius: 18px; display: block; }
+  .hero-logo-circle {
+    width: 100%; max-width: 300px; aspect-ratio: 1 / 1; margin: 0 auto;
+    border-radius: 50%; overflow: hidden;
+    border: 3px solid var(--gold);
+    box-shadow: 0 12px 28px rgba(7, 26, 61, 0.25), 0 0 0 4px rgba(212, 175, 55, 0.2);
+    background: #071a3d;
+  }
+  .hero-logo-circle img {
+    width: 100%; height: 100%; object-fit: cover;
+    transform: scale(1.07); border-radius: 0; box-shadow: none; display: block;
+  }
   .logo-face-front h3 { margin: 14px 0 4px; font-size: 22px; }
   .logo-card-hint { display: inline-flex; align-items: center; justify-content: center; gap: 6px; margin-top: 10px; background: linear-gradient(90deg, #fdfbf7, #f5e6b8); border: 1.5px solid var(--gold); color: var(--primary); font-size: 11.5px; font-weight: 800; padding: 6px 14px; border-radius: 999px; max-width: 100%; }
   .hero-logo-back-title { font-size: 15.5px; font-weight: 900; color: var(--primary); text-align: center; margin: 0 0 10px; padding-bottom: 8px; border-bottom: 2px solid var(--gold); }
@@ -981,7 +992,8 @@
   /* Live WhatsApp-Vorschau */
   .wa-live-preview { background: #e5ddd5; border: 1.5px solid #c7b9a5; border-radius: 16px; padding: 12px; margin-bottom: 14px; text-align: left; }
   .wa-preview-header { display: flex; align-items: center; gap: 10px; background: #075e54; color: #fff; padding: 8px 12px; border-radius: 12px 12px 0 0; margin: -12px -12px 10px -12px; }
-  .wa-preview-header img { width: 34px; height: 34px; border-radius: 50%; border: 1.5px solid var(--gold); background: #000; object-fit: cover; flex-shrink: 0; }
+  .wa-logo-wrap { width: 34px; height: 34px; border-radius: 50%; overflow: hidden; border: 1.5px solid var(--gold); background: #071a3d; flex-shrink: 0; }
+  .wa-logo-wrap img { width: 100%; height: 100%; object-fit: cover; transform: scale(1.07); display: block; }
   .wa-preview-header div { min-width: 0; line-height: 1.25; }
   .wa-preview-header b { display: block; font-size: 12.5px; color: #fff; }
   .wa-preview-header span { font-size: 10.5px; color: #d1fae5; }
@@ -1124,7 +1136,7 @@
   .legal-row { display: block; }
 
   @media (hover: hover) and (pointer: fine) {
-    .brand:hover img { transform: scale(1.06); box-shadow: 0 0 0 4px rgba(212,175,55,.4); }
+    .brand:hover .brand-logo-wrap { transform: scale(1.06); box-shadow: 0 0 0 4px rgba(212,175,55,.4); }
     .logo-card:hover { transform: translateY(-3px); }
     .status-pill:hover, .live-widget:hover { background: rgba(255,255,255,0.2); border-color: var(--gold); }
     .btn:hover, .wa-btn:hover, .photo-wa-btn:hover { transform: translateY(-1px); }
@@ -1155,7 +1167,7 @@
     header { padding: 8px 10px; }
     .header-inner { flex-wrap: wrap; gap: 6px; }
     .brand { order: 1; flex: 1 1 auto; min-width: 0; }
-    .brand img { width: 38px; height: 38px; min-width: 38px; }
+    .brand-logo-wrap { width: 38px; height: 38px; min-width: 38px; }
     .brand-text strong { font-size: 15px; }
     .brand-text span { font-size: 8px; letter-spacing: 0.8px; }
     .header-right { order: 2; width: 100%; display: contents; }
@@ -1201,7 +1213,7 @@
   <div class="intro-stage">
     <div class="intro-logo-ring">
       <div class="intro-logo-inner">
-        <img src="https://www.absprofis.de/logo.png" alt="A&BS AUTOPROFIS Logo">
+        <img src="https://www.absprofis.de/logo-neu.jpg" alt="A&amp;BS AUTOPROFIS Logo">
       </div>
     </div>
 
@@ -1249,7 +1261,9 @@
 <header>
   <div class="header-inner">
     <div class="brand" onclick="toggleLogoBubble(event)" title="Klicken für unser Qualitätsversprechen">
-      <img src="https://www.absprofis.de/logo.png" alt="A&BS AUTOPROFIS Logo">
+      <div class="brand-logo-wrap">
+        <img src="https://www.absprofis.de/logo-neu.jpg" alt="A&amp;BS AUTOPROFIS Logo">
+      </div>
       <div class="brand-text">
         <strong>A&amp;BS AUTOPROFIS</strong>
         <span>Kfz-Service Mariendorf</span>
@@ -1386,7 +1400,9 @@
     <!-- GROSSES FIRMENLOGO SWITCHT IN-PLACE ZUM STECKBRIEF & NACH 5 SEK. AUTOMATISCH ZURÜCK -->
     <div class="logo-card" id="heroLogoCard" onclick="toggleHeroLogoSwitch(event)" title="Tippen zum Umschalten">
       <div class="logo-face-front">
-        <img src="https://www.absprofis.de/logo.png" alt="A&BS AUTOPROFIS Werkstatt">
+        <div class="hero-logo-circle">
+          <img src="https://www.absprofis.de/logo-neu.jpg" alt="A&amp;BS AUTOPROFIS Mariendorf Kfz-Service">
+        </div>
         <h3>Kfz-Service Mariendorf</h3>
         <p style="font-size:14px;color:#555;margin:0;">Meisterbetrieb für alle Fahrzeugmarken</p>
         <div class="logo-card-hint">🔄 Auf das Logo tippen für Kurz-Infos</div>
@@ -2669,7 +2685,9 @@
       <!-- LIVE WHATSAPP-VORSCHAU MIT FIRMENLOGO -->
       <div class="wa-live-preview">
         <div class="wa-preview-header">
-          <img src="https://www.absprofis.de/logo.png" alt="A&BS AUTOPROFIS">
+          <div class="wa-logo-wrap">
+            <img src="https://www.absprofis.de/logo-neu.jpg" alt="A&amp;BS AUTOPROFIS">
+          </div>
           <div>
             <b>A&amp;BS AUTOPROFIS • Live-Nachrichtenvorschau</b>
             <span>Mariendorfer Damm 49 • 0176 72625 377</span>
